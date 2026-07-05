@@ -1,0 +1,20 @@
+{
+  "name": "volley-hero",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Score Hero-style volleyball game. Swipe to execute the ball's next touch.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "vite": "^5.2.0"
+  }
+}
